@@ -1,0 +1,6 @@
+{
+  "name": "Aurelia — Modern Women's Fashion",
+  "description": "Contemporary women's fashion boutique featuring western wear, ethnic silk sarees, kurtis, dresses, and curated seasonal collections.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
